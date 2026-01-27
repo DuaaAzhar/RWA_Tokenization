@@ -1,0 +1,105 @@
+# Dependabot configuration for automated dependency updates
+# https://docs.github.com/en/code-security/dependabot/dependabot-version-updates
+
+version: 2
+updates:
+  # Frontend (React/Vite)
+  - package-ecosystem: "npm"
+    directory: "/frontend"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "deps(frontend)"
+    labels:
+      - "dependencies"
+      - "frontend"
+    groups:
+      react:
+        patterns:
+          - "react*"
+          - "@types/react*"
+      build-tools:
+        patterns:
+          - "vite*"
+          - "@vitejs/*"
+          - "tailwindcss*"
+          - "postcss*"
+          - "autoprefixer"
+      testing:
+        patterns:
+          - "vitest*"
+          - "@testing-library/*"
+
+  # Backend (Node.js/Express)
+  - package-ecosystem: "npm"
+    directory: "/backend"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "deps(backend)"
+    labels:
+      - "dependencies"
+      - "backend"
+    groups:
+      express:
+        patterns:
+          - "express*"
+          - "cors"
+          - "helmet"
+      database:
+        patterns:
+          - "mongoose*"
+          - "mongodb*"
+      security:
+        patterns:
+          - "jsonwebtoken"
+          - "bcrypt*"
+
+  # Blockchain (Hardhat/Solidity)
+  - package-ecosystem: "npm"
+    directory: "/blockchain"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "deps(blockchain)"
+    labels:
+      - "dependencies"
+      - "blockchain"
+    groups:
+      hardhat:
+        patterns:
+          - "hardhat*"
+          - "@nomicfoundation/*"
+      openzeppelin:
+        patterns:
+          - "@openzeppelin/*"
+      ethers:
+        patterns:
+          - "ethers*"
+
+  # GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "dependencies"
+      - "ci"

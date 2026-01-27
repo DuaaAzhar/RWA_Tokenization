@@ -1,0 +1,220 @@
+name: PR Preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+env:
+  NODE_VERSION: '18.x'
+
+jobs:
+  # ============================================
+  # Build & Deploy Preview
+  # ============================================
+  preview:
+    name: Deploy Preview
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './frontend/package-lock.json'
+
+      - name: Install dependencies
+        working-directory: ./frontend
+        run: npm ci
+
+      - name: Build preview
+        working-directory: ./frontend
+        run: npm run build
+        env:
+          VITE_API_URL: ${{ vars.PREVIEW_API_URL }}
+
+      # Deploy to Vercel Preview
+      - name: Deploy to Vercel Preview
+        id: vercel-preview
+        if: ${{ vars.VERCEL_PREVIEW == 'true' }}
+        uses: amondnet/vercel-action@v25
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          working-directory: ./frontend
+          alias-domains: pr-${{ github.event.pull_request.number }}.rwa-hub.vercel.app
+
+      # Comment on PR with preview URL
+      - name: Comment Preview URL
+        if: ${{ vars.VERCEL_PREVIEW == 'true' && steps.vercel-preview.outputs.preview-url }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const previewUrl = '${{ steps.vercel-preview.outputs.preview-url }}';
+            const body = `## Preview Deployment
+
+            Your preview is ready!
+
+            | Name | Link |
+            |------|------|
+            | Preview URL | [${previewUrl}](${previewUrl}) |
+            | Commit | ${context.sha.substring(0, 7)} |
+
+            ---
+            _This preview was automatically deployed by GitHub Actions_`;
+
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: body
+            });
+
+  # ============================================
+  # Contract Size Check
+  # ============================================
+  contract-size:
+    name: Contract Size Check
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './blockchain/package-lock.json'
+
+      - name: Install dependencies
+        working-directory: ./blockchain
+        run: npm ci
+
+      - name: Check contract sizes
+        working-directory: ./blockchain
+        id: contract-size
+        run: |
+          npx hardhat compile
+          echo "## Contract Sizes" >> $GITHUB_STEP_SUMMARY
+          npx hardhat size-contracts 2>/dev/null || echo "Size check plugin not installed" >> $GITHUB_STEP_SUMMARY
+
+  # ============================================
+  # Gas Report
+  # ============================================
+  gas-report:
+    name: Gas Report
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './blockchain/package-lock.json'
+
+      - name: Install dependencies
+        working-directory: ./blockchain
+        run: npm ci
+
+      - name: Run tests with gas report
+        working-directory: ./blockchain
+        run: npx hardhat test
+        env:
+          REPORT_GAS: true
+
+      - name: Add gas report to summary
+        run: |
+          echo "## Gas Report" >> $GITHUB_STEP_SUMMARY
+          echo "Gas report generated during test run" >> $GITHUB_STEP_SUMMARY
+
+  # ============================================
+  # Bundle Size Analysis
+  # ============================================
+  bundle-analysis:
+    name: Bundle Analysis
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './frontend/package-lock.json'
+
+      - name: Install dependencies
+        working-directory: ./frontend
+        run: npm ci
+
+      - name: Build and analyze bundle
+        working-directory: ./frontend
+        run: |
+          npm run build
+          echo "## Bundle Size Report" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| File | Size |" >> $GITHUB_STEP_SUMMARY
+          echo "|------|------|" >> $GITHUB_STEP_SUMMARY
+          for file in dist/assets/*.js dist/assets/*.css; do
+            if [ -f "$file" ]; then
+              size=$(du -h "$file" | cut -f1)
+              filename=$(basename "$file")
+              echo "| $filename | $size |" >> $GITHUB_STEP_SUMMARY
+            fi
+          done
+
+  # ============================================
+  # Lighthouse Audit (Optional)
+  # ============================================
+  lighthouse:
+    name: Lighthouse Audit
+    runs-on: ubuntu-latest
+    if: ${{ vars.RUN_LIGHTHOUSE == 'true' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './frontend/package-lock.json'
+
+      - name: Install dependencies
+        working-directory: ./frontend
+        run: npm ci
+
+      - name: Build
+        working-directory: ./frontend
+        run: npm run build
+
+      - name: Run Lighthouse
+        uses: treosh/lighthouse-ci-action@v10
+        with:
+          configPath: './lighthouserc.json'
+          uploadArtifacts: true
+          temporaryPublicStorage: true
+        continue-on-error: true

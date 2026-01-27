@@ -1,0 +1,626 @@
+2026-01-12 12:07:30 [ERROR]: Error initializing blockchain:
+2026-01-20 13:09:37 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 15:36:31 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:12:18 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:13:13 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:13:32 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:26:36 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:28:24 [ERROR]: Create asset error: Cannot convert undefined to a BigInt
+TypeError: Cannot convert undefined to a BigInt
+    at BigInt (<anonymous>)
+    at createAsset (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/controllers/assetController.js:155:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:29:45 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:29:45 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 16:29:45 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:29 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:29 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:29 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:36 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:36 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:36 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:42 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:42 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:02:42 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:08:39 [ERROR]: Signature verification error: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+TypeError: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+    at makeError (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:130:21)
+    at assert (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:157:15)
+    at assertArgument (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:169:5)
+    at _getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:28:36)
+    at getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:38:12)
+    at Signature.from (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signature.js:281:51)
+    at SigningKey.recoverPublicKey (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signing-key.js:146:46)
+    at recoverAddress (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/transaction/address.js:27:49)
+    at Object.verifyMessage (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/hash/message.js:53:42)
+    at verifySignature (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/middleware/auth.js:107:37)
+2026-01-20 17:08:39 [ERROR]: Unhandled error: Unexpected token i in JSON at position 2
+SyntaxError: Unexpected token i in JSON at position 2
+    at JSON.parse (<anonymous>)
+    at parse (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/types/json.js:92:19)
+    at /home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)
+    at invokeCallback (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:238:16)
+    at done (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:517:28)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2026-01-20 17:08:39 [ERROR]: Get asset error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+    at SchemaObjectId.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1288:12)
+    at SchemaType.castForQuery (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1724:17)
+    at cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:5060:12)
+    at Query._castConditions (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2697:8)
+    at model.Query.exec (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getAsset (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/controllers/assetController.js:79:17)
+2026-01-20 17:08:52 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:08:52 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:08:52 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:08:58 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:08:58 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:08:58 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:06 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:06 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:06 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:16 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:16 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:16 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:31 [ERROR]: Signature verification error: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+TypeError: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+    at makeError (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:130:21)
+    at assert (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:157:15)
+    at assertArgument (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:169:5)
+    at _getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:28:36)
+    at getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:38:12)
+    at Signature.from (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signature.js:281:51)
+    at SigningKey.recoverPublicKey (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signing-key.js:146:46)
+    at recoverAddress (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/transaction/address.js:27:49)
+    at Object.verifyMessage (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/hash/message.js:53:42)
+    at verifySignature (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/middleware/auth.js:107:37)
+2026-01-20 17:09:31 [ERROR]: Unhandled error: Unexpected token i in JSON at position 2
+SyntaxError: Unexpected token i in JSON at position 2
+    at JSON.parse (<anonymous>)
+    at parse (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/types/json.js:92:19)
+    at /home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)
+    at invokeCallback (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:238:16)
+    at done (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:517:28)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2026-01-20 17:09:31 [ERROR]: Get asset error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+    at SchemaObjectId.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1288:12)
+    at SchemaType.castForQuery (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1724:17)
+    at cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:5060:12)
+    at Query._castConditions (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2697:8)
+    at model.Query.exec (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getAsset (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/controllers/assetController.js:79:17)
+2026-01-20 17:09:44 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:44 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:09:44 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:11:01 [ERROR]: Signature verification error: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+TypeError: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+    at makeError (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:130:21)
+    at assert (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:157:15)
+    at assertArgument (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:169:5)
+    at _getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:28:36)
+    at getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:38:12)
+    at Signature.from (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signature.js:281:51)
+    at SigningKey.recoverPublicKey (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signing-key.js:146:46)
+    at recoverAddress (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/transaction/address.js:27:49)
+    at Object.verifyMessage (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/hash/message.js:53:42)
+    at verifySignature (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/middleware/auth.js:107:37)
+2026-01-20 17:11:01 [ERROR]: Unhandled error: Unexpected token i in JSON at position 2
+SyntaxError: Unexpected token i in JSON at position 2
+    at JSON.parse (<anonymous>)
+    at parse (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/types/json.js:92:19)
+    at /home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)
+    at invokeCallback (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:238:16)
+    at done (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:517:28)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2026-01-20 17:11:01 [ERROR]: Get asset error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+    at SchemaObjectId.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1288:12)
+    at SchemaType.castForQuery (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1724:17)
+    at cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:5060:12)
+    at Query._castConditions (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2697:8)
+    at model.Query.exec (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getAsset (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/controllers/assetController.js:79:17)
+2026-01-20 17:12:29 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:12:29 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:12:29 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:12:40 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:12:40 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:12:40 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:12:53 [ERROR]: Signature verification error: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+TypeError: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+    at makeError (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:130:21)
+    at assert (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:157:15)
+    at assertArgument (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:169:5)
+    at _getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:28:36)
+    at getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:38:12)
+    at Signature.from (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signature.js:281:51)
+    at SigningKey.recoverPublicKey (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signing-key.js:146:46)
+    at recoverAddress (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/transaction/address.js:27:49)
+    at Object.verifyMessage (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/hash/message.js:53:42)
+    at verifySignature (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/middleware/auth.js:107:37)
+2026-01-20 17:12:54 [ERROR]: Unhandled error: Unexpected token i in JSON at position 2
+SyntaxError: Unexpected token i in JSON at position 2
+    at JSON.parse (<anonymous>)
+    at parse (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/types/json.js:92:19)
+    at /home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)
+    at invokeCallback (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:238:16)
+    at done (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:517:28)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2026-01-20 17:12:54 [ERROR]: Get asset error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+    at SchemaObjectId.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1288:12)
+    at SchemaType.castForQuery (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1724:17)
+    at cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:5060:12)
+    at Query._castConditions (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2697:8)
+    at model.Query.exec (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getAsset (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/controllers/assetController.js:79:17)
+2026-01-20 17:16:11 [ERROR]: Signature verification error: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+TypeError: invalid BytesLike value (argument="signature", value="0xinvalidsignature", code=INVALID_ARGUMENT, version=6.16.0)
+    at makeError (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:130:21)
+    at assert (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:157:15)
+    at assertArgument (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/errors.js:169:5)
+    at _getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:28:36)
+    at getBytes (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/utils/data.js:38:12)
+    at Signature.from (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signature.js:281:51)
+    at SigningKey.recoverPublicKey (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/crypto/signing-key.js:146:46)
+    at recoverAddress (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/transaction/address.js:27:49)
+    at Object.verifyMessage (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/ethers/lib.commonjs/hash/message.js:53:42)
+    at verifySignature (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/middleware/auth.js:107:37)
+2026-01-20 17:16:11 [ERROR]: Unhandled error: Unexpected token i in JSON at position 2
+SyntaxError: Unexpected token i in JSON at position 2
+    at JSON.parse (<anonymous>)
+    at parse (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/types/json.js:92:19)
+    at /home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:203:9)
+    at invokeCallback (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:238:16)
+    at done (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:517:28)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2026-01-20 17:16:11 [ERROR]: Get asset error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Asset"
+    at SchemaObjectId.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1288:12)
+    at SchemaType.castForQuery (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/schemaType.js:1724:17)
+    at cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:5060:12)
+    at Query._castConditions (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:2697:8)
+    at model.Query.exec (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/mongoose/lib/query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getAsset (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/controllers/assetController.js:79:17)
+2026-01-20 17:23:01 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:23:01 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:23:01 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20 17:43:07 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 01:24:14 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 01:24:14 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 01:24:14 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 01:24:14 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 02:08:15 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 13:14:46 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 13:14:46 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 13:14:46 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 13:14:46 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 13:14:46 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 13:19:55 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-22 15:18:25 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1817:16)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/node_modules/express/lib/application.js:635:24)
+    at startServer (/home/duaa-1298/Documents/myProjects/RealWordAssetsTokenization/backend/src/server.js:104:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)

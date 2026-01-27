@@ -1,0 +1,68 @@
+[
+  {
+    "poolId": 0,
+    "stakingToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardRate": "0",
+    "startTime": "2026-01-26T10:55:48.000Z",
+    "endTime": "2026-02-25T10:54:48.000Z",
+    "minStakeAmount": "10000000000000000000",
+    "lockDuration": 604800,
+    "isActive": false
+  },
+  {
+    "poolId": 1,
+    "stakingToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardRate": "0",
+    "startTime": "2026-01-26T10:55:48.000Z",
+    "endTime": "2026-03-27T10:54:48.000Z",
+    "minStakeAmount": "100000000000000000000",
+    "lockDuration": 1209600,
+    "isActive": false
+  },
+  {
+    "poolId": 2,
+    "stakingToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardRate": "0",
+    "startTime": "2026-01-26T10:55:48.000Z",
+    "endTime": "2026-04-26T10:54:48.000Z",
+    "minStakeAmount": "50000000000000000000",
+    "lockDuration": 2592000,
+    "isActive": false
+  },
+  {
+    "poolId": 3,
+    "stakingToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardRate": "792744799594114",
+    "startTime": "2026-01-26T11:22:52.000Z",
+    "endTime": "2026-03-27T11:21:52.000Z",
+    "minStakeAmount": "100000000000000000000",
+    "lockDuration": 604800,
+    "isActive": true
+  },
+  {
+    "poolId": 4,
+    "stakingToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardRate": "1585489599188229",
+    "startTime": "2026-01-26T11:22:52.000Z",
+    "endTime": "2026-04-26T11:21:52.000Z",
+    "minStakeAmount": "500000000000000000000",
+    "lockDuration": 1209600,
+    "isActive": true
+  },
+  {
+    "poolId": 5,
+    "stakingToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardToken": "0xCafac3dD18aC6c6e92c921884f9E4176737C052c",
+    "rewardRate": "2378234398782343",
+    "startTime": "2026-01-26T11:22:52.000Z",
+    "endTime": "2026-07-25T11:21:52.000Z",
+    "minStakeAmount": "1000000000000000000000",
+    "lockDuration": 2592000,
+    "isActive": true
+  }
+]

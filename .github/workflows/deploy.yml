@@ -1,0 +1,229 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Environment to deploy to'
+        required: true
+        default: 'staging'
+        type: choice
+        options:
+          - staging
+          - production
+
+env:
+  NODE_VERSION: '18.x'
+
+jobs:
+  # ============================================
+  # Determine Deployment Environment
+  # ============================================
+  determine-env:
+    name: Determine Environment
+    runs-on: ubuntu-latest
+    outputs:
+      environment: ${{ steps.set-env.outputs.environment }}
+    steps:
+      - name: Set environment
+        id: set-env
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "environment=${{ github.event.inputs.environment }}" >> $GITHUB_OUTPUT
+          elif [[ "${{ github.ref }}" == refs/tags/v* ]]; then
+            echo "environment=production" >> $GITHUB_OUTPUT
+          else
+            echo "environment=staging" >> $GITHUB_OUTPUT
+          fi
+
+  # ============================================
+  # Build Frontend
+  # ============================================
+  build-frontend:
+    name: Build Frontend
+    needs: determine-env
+    runs-on: ubuntu-latest
+    environment: ${{ needs.determine-env.outputs.environment }}
+    defaults:
+      run:
+        working-directory: ./frontend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './frontend/package-lock.json'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build for ${{ needs.determine-env.outputs.environment }}
+        run: npm run build
+        env:
+          VITE_API_URL: ${{ vars.VITE_API_URL }}
+          VITE_CHAIN_ID: ${{ vars.VITE_CHAIN_ID }}
+          VITE_RPC_URL: ${{ vars.VITE_RPC_URL }}
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-${{ needs.determine-env.outputs.environment }}
+          path: ./frontend/dist
+          retention-days: 7
+
+  # ============================================
+  # Deploy Frontend to Vercel (Example)
+  # ============================================
+  deploy-frontend:
+    name: Deploy Frontend
+    needs: [determine-env, build-frontend]
+    runs-on: ubuntu-latest
+    environment: ${{ needs.determine-env.outputs.environment }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: frontend-${{ needs.determine-env.outputs.environment }}
+          path: ./frontend/dist
+
+      # Deploy to Vercel
+      - name: Deploy to Vercel
+        if: ${{ vars.DEPLOY_TO_VERCEL == 'true' }}
+        uses: amondnet/vercel-action@v25
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          working-directory: ./frontend
+          vercel-args: ${{ needs.determine-env.outputs.environment == 'production' && '--prod' || '' }}
+
+      # Alternative: Deploy to GitHub Pages
+      - name: Deploy to GitHub Pages
+        if: ${{ vars.DEPLOY_TO_GITHUB_PAGES == 'true' && needs.determine-env.outputs.environment == 'production' }}
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./frontend/dist
+
+  # ============================================
+  # Deploy Backend to Railway/Render (Example)
+  # ============================================
+  deploy-backend:
+    name: Deploy Backend
+    needs: [determine-env]
+    runs-on: ubuntu-latest
+    environment: ${{ needs.determine-env.outputs.environment }}
+    if: ${{ vars.DEPLOY_BACKEND == 'true' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Deploy to Railway
+      - name: Deploy to Railway
+        if: ${{ vars.DEPLOY_TO_RAILWAY == 'true' }}
+        uses: bervProject/railway-deploy@main
+        with:
+          railway_token: ${{ secrets.RAILWAY_TOKEN }}
+          service: backend
+
+      # Alternative: Deploy to Render via webhook
+      - name: Deploy to Render
+        if: ${{ vars.DEPLOY_TO_RENDER == 'true' }}
+        run: |
+          curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+
+  # ============================================
+  # Deploy Smart Contracts
+  # ============================================
+  deploy-contracts:
+    name: Deploy Contracts
+    needs: [determine-env]
+    runs-on: ubuntu-latest
+    environment: ${{ needs.determine-env.outputs.environment }}
+    if: ${{ github.event_name == 'workflow_dispatch' && vars.DEPLOY_CONTRACTS == 'true' }}
+    defaults:
+      run:
+        working-directory: ./blockchain
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: './blockchain/package-lock.json'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Compile contracts
+        run: npx hardhat compile
+
+      - name: Deploy to ${{ needs.determine-env.outputs.environment }}
+        run: |
+          if [[ "${{ needs.determine-env.outputs.environment }}" == "production" ]]; then
+            npx hardhat run scripts/deploy.js --network mainnet
+          else
+            npx hardhat run scripts/deploy.js --network sepolia
+          fi
+        env:
+          PRIVATE_KEY: ${{ secrets.DEPLOYER_PRIVATE_KEY }}
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+          ALCHEMY_API_KEY: ${{ secrets.ALCHEMY_API_KEY }}
+
+  # ============================================
+  # Create Release
+  # ============================================
+  create-release:
+    name: Create Release
+    needs: [deploy-frontend, deploy-backend]
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/v')
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          generate_release_notes: true
+          draft: false
+          prerelease: ${{ contains(github.ref, '-beta') || contains(github.ref, '-alpha') }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # ============================================
+  # Notify Deployment Status
+  # ============================================
+  notify:
+    name: Notify
+    needs: [deploy-frontend, deploy-backend]
+    runs-on: ubuntu-latest
+    if: always()
+
+    steps:
+      - name: Send notification
+        run: |
+          if [[ "${{ needs.deploy-frontend.result }}" == "success" ]] && [[ "${{ needs.deploy-backend.result }}" == "success" ]]; then
+            echo "Deployment successful!"
+          else
+            echo "Deployment had issues. Check the workflow logs."
+          fi
